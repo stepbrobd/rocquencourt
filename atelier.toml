@@ -6,6 +6,5 @@ systems = ["x86_64-linux", "aarch64-linux", "aarch64-darwin"]
 include = ["legacyPackages.*.**"]
 
 exclude = [
-  "legacyPackages.*.coqPackages*.vsrocq-language-server", # broken
-  "legacyPackages.*.coqPackages*.VSTlib", # broken
+  "legacyPackages.*.rocqPackages*.VSTlib", # broken
 ]
